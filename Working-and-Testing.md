@@ -1,7 +1,8 @@
 ## Testing 
-
-discuss how code testing was performed BOTH for JUnit and Integration testing. Show screnshots of testing results.
-
+- There is currently partial unit testing and no integration testing. 
+- The interconnected classes made it difficult to test each component. For instance, if I wanted to test if a user added a project correctly I would have to create an artificial user that doesn't involve google's api for sign-in and connect to a database within one function. 
+- The unit testing below is from the Project class where its getters and setters work correctly. 
+![UnitTestingOne](https://i.postimg.cc/j5zmHFmW/Screen-Shot-2021-04-28-at-3-34-26-PM.png)
 ## Work Instance 1-X
 
 ### Before and after pressing the Menu Button to create a new Project
