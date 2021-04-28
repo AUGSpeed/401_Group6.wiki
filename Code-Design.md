@@ -1,1 +1,1 @@
-![1](images/UML.PNG)
+![1](images/UML.png)
