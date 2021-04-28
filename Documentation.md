@@ -4,9 +4,14 @@ JavaDoc URL: Posting of JavaDoc code to your server account. Turn in URL to webs
 
 ## Scrum Project Docs
 
-show a screen shot that is READABLE (make it large enough) that shows the final Scrum Board with various taks and who completed them
-show velocity chart
-show burndown chart
+### The Final scrum board
+![1](images/FinalScrum.PNG)
+
+### The Velocity Board
+![2](images/Velocity.PNG)
+
+### The Burndown Chart
+![3](images/Burndown.PNG)
 
 ## Communicataions
 
