@@ -10,9 +10,11 @@ show burndown chart
 
 ## Communicataions
 
-show proof of use of following (via screenshots /charts): Android Studio, JUnit Test Cases, Git , OpenSource GitHub Repository, ZenHub and Slack
-
+### Android Studio
 ![1](images/CommunicationsAndroidStudio.PNG)
+### GitHub
 ![2](images/CommunicationsGitHub.PNG)
+### ZenHub
 ![3](images/CommunicationsZenHub.PNG)
+### Discord (Instead of Slack)
 ![4](images/CommunicationsDiscord.PNG)
