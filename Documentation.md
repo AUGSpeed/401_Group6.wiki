@@ -13,7 +13,7 @@
 ### The Burndown Chart
 ![3](images/Burndown.PNG)
 
-## Communicataions
+## Communications
 
 ### Android Studio
 ![1](images/CommunicationsAndroidStudio.PNG)
