@@ -2,6 +2,10 @@
 
 [http://csweb01.csueastbay.edu/~fr5826/Project3/](http://csweb01.csueastbay.edu/~fr5826/Project3/)
 
+## Scrum Meeting (Item 5: Collaboration)
+
+YouTube Link to a mock scrum meeting: [https://www.youtube.com/watch?v=Jnqtdl-By5o](https://www.youtube.com/watch?v=Jnqtdl-By5o)
+
 ## Scrum Project Docs
 
 ### The Final scrum board
