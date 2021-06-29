@@ -4,10 +4,10 @@ You can access the pages below to get a rough idea of what was made in this proj
 
 ## Authors:
 
-Michael LaRussa (AUGSpeed)
-Colin Kawai (colinkawai)
-Ehab Hanhan (ehanhan)
-Sahej Hundal (sahejhundal)
+* Michael LaRussa (AUGSpeed)
+* Colin Kawai (colinkawai)
+* Ehab Hanhan (ehanhan)
+* Sahej Hundal (sahejhundal)
 
 
 ## Table of Contents:
